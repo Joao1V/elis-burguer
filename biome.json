@@ -1,0 +1,74 @@
+{
+   "vcs": {
+      "enabled": true,
+      "clientKind": "git",
+      "useIgnoreFile": true
+   },
+   "files": {
+      "ignoreUnknown": true,
+      "includes": ["**", "!node_modules", "!.next", "!dist", "!build"]
+   },
+   "formatter": {
+      "enabled": true,
+      "indentStyle": "space",
+      "indentWidth": 3,
+      "lineWidth": 100,
+      "bracketSpacing": true,
+      "bracketSameLine": false,
+      "attributePosition": "auto"
+   },
+   "javascript": {
+      "formatter": {
+         "quoteStyle": "single",
+         "semicolons": "always",
+         "bracketSpacing": true,
+         "bracketSameLine": false,
+         "attributePosition": "auto"
+      }
+   },
+   "linter": {
+      "enabled": true,
+      "rules": {
+         "recommended": true,
+         "style": {
+            "useImportType": "error"
+         },
+         "suspicious": {
+            "noExplicitAny": "off",
+            "noArrayIndexKey": "off"
+         },
+         "complexity": {
+            "noStaticOnlyClass": "off"
+         },
+         "correctness": {
+            "useExhaustiveDependencies": "off"
+         },
+         "a11y": {
+            "noStaticElementInteractions": "off"
+         }
+      },
+      "domains": {
+         "next": "recommended",
+         "react": "recommended"
+      }
+   },
+   "assist": {
+      "actions": {
+         "source": {
+            "organizeImports": "on"
+         }
+      }
+   },
+   "overrides": [
+      {
+         "includes": ["src/styles.css"],
+         "linter": {
+            "rules": {
+               "suspicious": {
+                  "noUnknownAtRules": "off"
+               }
+            }
+         }
+      }
+   ]
+}
